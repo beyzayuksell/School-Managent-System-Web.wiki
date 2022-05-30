@@ -24,7 +24,7 @@
 
 ![](https://github.com/beyzayuksell/SchoolManagentSystem-Web/blob/main/student-management-system/ImagesForSms/DeleteStudentJPG.JPG)
 
-### /MySQL Students Table
+### MySQL Students Table
 
 ![](https://github.com/beyzayuksell/SchoolManagentSystem-Web/blob/main/student-management-system/ImagesForSms/MySQL_StudentsTable.JPG)
 
